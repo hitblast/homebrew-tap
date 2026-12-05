@@ -1,9 +1,9 @@
 cask "preconnect" do
-  version "2.1.4+202611011"
+  version "2.1.6+202611046"
   escaped_version = version.to_s.gsub("+", "%2B")
 
   url "https://github.com/sabbirba/preconnect/releases/download/v#{escaped_version}/PreConnect-macos-release-#{escaped_version}.pkg"
-  sha256 "d2ac488d1fa73e99052adc4b6c1704a18cc6ae6108970f96cfe7615b3d53655f"
+  sha256 "e40e0edfaafdc801cec5ffbeda5cf353299f418b90d2b8ecbd2bf58e611f7a41"
 
   name "PreConnect"
   desc "Fast, Calm Academic Companion App. An initiative run by BRAC University students."

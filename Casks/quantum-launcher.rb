@@ -1,13 +1,13 @@
 cask "quantum-launcher" do
-  version "0.5.1"
+  version "0.6.0"
 
   on_arm do
     url "https://github.com/Mrmayman/quantumlauncher/releases/download/v#{version}/quantum_launcher_macos_aarch64.dmg"
-    sha256 "5a9744d553e4871ee5a6300ec4660333e1fa35b9689b45c56540cb1ea219a596"
+    sha256 "e13aac52bed804101a47f55695b3836503dd63851d196b92b2018a9307541241"
   end
   on_intel do
     url "https://github.com/Mrmayman/quantumlauncher/releases/download/v#{version}/quantum_launcher_macos_x86_64.dmg"
-    sha256 "6a0e9fcaa5cd92080689a9c77d11475272ce2d6e78c0ddc0d8b3fc39a6dc8b9d"
+    sha256 "b3275ca1e94832093aeca2d8c39dd1246ceb6c59e0f236235b417eb0137c8750"
   end
 
   name "QuantumLauncher"
